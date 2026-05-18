@@ -88,7 +88,8 @@ Secondary: Performance monitoring, workflow organization, and quality assurance.
 [Momen Elbadri]
 
 📂 Project Files
-Access all project files, marketing strategies, and creatives here:
+Access all project strategic documents and creatives here:
+[https://drive.google.com/drive/u/0/folders/10L4hoFDAiDYREG8QZzHFSTAJSMZeDCfd]
 
 ⚖️ License
 All rights reserved ©️ 2026 Viora Store Team | DEPI Cohort
